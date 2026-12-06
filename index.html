@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home page</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- PLUGIN: GLightbox CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox/dist/css/glightbox.min.css">
+    <!-- SweetAlert2 CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <!-- PLGUIN: Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css">
+    <!-- Customize -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Part1: Header Area(Logo, menu)==> common  -->
+    <header class="shop-header-container">
+        <nav class="navbar navbar-expand-lg px-3">
+            <!-- area1 Logo -->
+            <a href="index.html" class="navbar-brand fw-bold shop-logo">
+                Bean Boutique Coffee Shop 
+            </a>
+            <!-- area2 cart(visible always), hamburger(visible mobile) -->
+            <div class="d-flex align-items-center order-lg-last ms-auto"> 
+                <!-- Cart -->
+                <a href="cart.html" class="btn me-2 me-lg-0 text-decoration-none position-relative shop-cart-outline">
+                    <i class="bi bi-basket-fill"></i>
+                    <span class="d-none d-sm-inline ms-1">Cart</span>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger shop-cart-badge" id="shopCartBadge">
+                        0
+                    </span>
+                </a>
+
+                <!-- hamburger -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#shopNavLinks">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+            <!-- area3 5 page links(normal direct) (mobile dropdown) -->
+            <div class="collapse navbar-collapse py-3 px-2 py-lg-0 px-lg-0" id="shopNavLinks">
+                <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item"><a href="index.html" class="nav-link active">Home</a></li>
+                    <li class="nav-item"><a href="coffees.html" class="nav-link">Coffee</a></li>
+                    <li class="nav-item"><a href="equipments.html" class="nav-link">Brewing Equipment</a></li>
+                    <li class="nav-item"><a href="events.html" class="nav-link">Event</a></li>
+                    <li class="nav-item"><a href="subscriptions.html" class="nav-link">Subscription</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Part2: Main ==> Specific -->
+    <main>
+        <section>
+            <!-- Swiper wrapper for images -->
+            <div class="swiper shop-swiper-container">
+                <div class="swiper-wrapper">
+                    <!-- 1. Image Swiper -->
+                    <div class="swiper-slide">
+                        <!-- 1: Image  -->
+                        <img src="images/main slide.jpg 3.jpg" alt="slide1">
+                        <!-- 2: overlay area over image  -->
+                        <div class="shop-slide-overlay"></div>
+                        <!-- 3: Text on overlay -->
+                        <div class="container shop-slide-content">
+                            <span class="shop-overlay-subtitle">
+                                WELCOME TO OUR LITTLE COFFEE CORNER
+                            </span>
+                            <h1>A Perfect <span class="word-drop word-drop--delay-1">Coffee</span> Moment</h1>
+                            <p class="word-drop word-drop--delay-2">
+                                Discover the art of freshly brewed coffee, delicious flavors, and cozy moments made just for you.
+                            </p>
+                            <a href="coffees.html" class="btn btn-warning btn-lg word-drop word-drop--delay-3">
+                                Explore More
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 2. Image Swiper -->
+                    <div class="swiper-slide">
+                        <!-- 1: Image  -->
+                        <img src="images/main slide. jpg1.jpg" alt="slide1">
+                        <!-- 2: overlay area over image  -->
+                        <div class="shop-slide-overlay"></div>
+                        <!-- 3: Text on overlay -->
+                        <div class="container shop-slide-content">
+                            <span class="shop-overlay-subtitle">
+                                "WELCOME TO OUR LITTLE COFFEE CORNER"
+                            </span>
+                            <h1>A Perfect <span class="word-drop word-drop--delay-1">Coffee</span> Moment</h1>
+                            <p class="word-drop word-drop--delay-2">
+                                Discover the art of freshly brewed coffee, delicious flavors, and cozy moments made just for you.
+                            </p>
+                            <a href="coffees.html" class="btn btn-warning btn-lg word-drop word-drop--delay-3">
+                                Explore More
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- 3. Image swiper -->
+                    <div class="swiper-slide">
+                        <!-- 1: Image  -->
+                        <img src="images/main slide.jpg2.jpg" alt="slide1">
+                        <!-- 2: overlay area over image  -->
+                        <div class="shop-slide-overlay"></div>
+                        <!-- 3: Text on overlay -->
+                        <div class="container shop-slide-content">
+                            <span class="shop-overlay-subtitle word-drop">
+                                "WELCOME TO OUR LITTLE COFFEE CORNER"
+                            </span>
+                            <h1>A Perfect <span class="word-drop word-drop--delay-1">Coffee</span> Moment</h1>
+                            <p class="word-drop word-drop--delay-2">
+                                Discover the art of freshly brewed coffee, delicious flavors, and cozy moments made just for you.
+                            </p>
+                            <a href="coffees.html" class="btn btn-warning btn-lg word-drop word-drop--delay-3">
+                                Explore More
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="swiper-pagination"></div>
+                <div class="swiper-button-prev"></div>
+                <div class="swiper-button-next"></div>
+            </div>
+        </section>
+
+        <!-- Simple Section -->
+        <section class="shop-collections" id="shopCollections">
+            <div class="shop-collections-grid">
+                <!-- large card -->
+                <div class="shop-collections-card large">
+                    <a href="images/coffee slide pic1.jpg" class="glightbox" data-gallery="coffee-collections" data-glightbox="title: Signature Roast; description: Freshly roasted specialty coffee blends.">
+                        <img src="images/coffee slide pic1.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- small card -->
+                <div class="shop-collections-card">
+                    <a href="images/slide coffee 2.jpg" class="glightbox" data-gallery="coffee-collections" data-glightbox="title: Morning Espresso; description: Rich crema and balanced aroma.">
+                        <img src="images/slide coffee 2.jpg" alt="">
+                    </a>
+                </div>
+
+                <div class="shop-collections-card">
+                    <a href="images/639607ee371348235d95d644837bfd7b.jpg" class="glightbox" data-gallery="coffee-collections" data-glightbox="title: Cozy Cafe Pour; description: Handcrafted cups made daily.">
+                        <img src="images/639607ee371348235d95d644837bfd7b.jpg" alt="">
+                    </a>
+                </div>
+
+                <!-- wild card -->
+                <div class="shop-collections-card wide">
+                    <a href="images/coffee mini pic 3.jpg" class="glightbox" data-gallery="coffee-collections" data-glightbox="title: Brewing Corner; description: Tools and blends for your home setup.">
+                        <img src="images/coffee mini pic 3.jpg" alt="">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Part3: Footer Area ==> common -->
+    <footer class="shop-footer-container">
+        <div>
+            <p>
+                &copy; SPRING-2026 Front End Web Develpment 
+                All Rights reserved
+            </p>
+        </div>
+        <div>
+            <p class="shop-footer-built-name">
+                Built by May Myat Won Khin_NCCID <br>
+                Strategy First International College
+            </p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <!-- GLightbox JS -->
+    <script src="https://cdn.jsdelivr.net/npm/glightbox/dist/js/glightbox.min.js"></script>
+    <!-- Customiz JS  -->
+    <script src="js/script.js"></script>
+
+    <script>
+        const mySwiper = new Swiper(".shop-swiper-container", {
+            loop: true,
+            speed: 1000,
+            autoplay: {
+                delay: 4000,
+                disableOnInteraction: false,
+                pauseOnMouseEnter: true
+            },
+            pagination: {
+                el: ".swiper-pagination",
+                clickable: true
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev"
+            }
+        });
+    </script>
+</body>
+</html> 

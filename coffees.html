@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Shop</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!-- SweetAlert2 CSS CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+    <!-- Customize -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/coffees.css">
+</head>
+<body>
+    <!-- Part1: Header Area(Logo, menu)==> common  -->
+     <header class="shop-header-container">
+        <nav class="navbar navbar-expand-lg px-3">
+            <!-- area1 Logo -->
+            <a href="index.html" class="navbar-brand fw-bold shop-logo">
+                Bean Boutique Coffee Shop 
+            </a>
+            <!-- area2 cart(visible always), hamburger(visible mobile) -->
+            <div class="d-flex align-items-center order-lg-last ms-auto"> 
+                <!-- Cart -->
+                <a href="cart.html" class="btn me-2 me-lg-0 text-decoration-none position-relative shop-cart-outline">
+                    <i class="bi bi-basket-fill"></i>
+                    <span class="d-none d-sm-inline ms-1">Cart</span>
+                    <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger shop-cart-badge" id="shopCartBadge">
+                        0
+                    </span>
+                </a>
+
+                <!-- hamburger -->
+                <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#shopNavLinks">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+            </div>
+            <!-- area3 5 page links(normal direct) (mobile dropdown) -->
+            
+            <div class="collapse navbar-collapse py-3 px-2 py-lg-0 px-lg-0" id="shopNavLinks">
+                <ul class="navbar-nav mb-2 mb-lg-0 fw-semibold">
+                    <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+                    <li class="nav-item"><a href="coffees.html" class="nav-link active">Coffee</a></li>
+                    <li class="nav-item"><a href="equipments.html" class="nav-link">Brewing Equipment</a></li>
+                    <li class="nav-item"><a href="events.html" class="nav-link">Event</a></li>
+                    <li class="nav-item"><a href="subscriptions.html" class="nav-link">Subscription</a></li>
+
+                </ul>
+            </div>
+        </nav>
+
+     </header>
+    
+    <!-- Part2: Main ==> Specific -->
+
+    <main>
+        <!-- Part1 Searching Area -->
+         <div class="shop-search-container">
+            <!-- Part1.1 Search box with text box -->
+            <input type="text" class="shop-search-box" id="shopSearchBox" 
+                    placeholder="Search by blend name...">
+
+            <!-- Part1.2 Search box with Category button -->
+            <div class="shop-search-category" id="shopSearchCategory">
+
+            </div>
+
+            <!-- Part1.3 Not found message area -->
+             <div class="shop-search-not-found" id="shopSearchNotFound">
+                No matching coffee blends found. Try another roast or tasting note!
+                
+             </div>
+         </div>
+        <!-- Part2 Products list area d by JS-->
+         <div class="shop-product-container" id="shopProductContainer">
+         </div>
+
+        <!-- Part3 Enlarge image by using AOS plugins -->
+        <div id="shopImageModal" class="shop-image-modal">
+            <span class="close-btn">&times;</span>
+            <img alt="Enlarge Image View" class="shop-image-content" id="shopImageContent">
+
+        </div>
+        
+
+    </main>
+
+    <!-- Part3: Footer Area ==> common -->
+
+
+    <footer class="shop-footer-container">
+        <div>
+            <p>
+                &copf; SPRING-2026 Front End Web Develpment 
+                All Rights reserved
+            </p>
+
+        </div>
+        <div>
+            <p class="shop-footer-built-name">
+                Built by May Myat Won Khin_NCCID <br>
+                Strategy First International College
+            </p>
+        </div>
+
+
+
+    </footer>
+
+
+
+
+
+
+
+
+    <!-- Bootstrap JavaScript -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- SweetAlert2 JS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <!-- Customiz JS  -->
+    <script src="js/script.js"></script>
+    <script src="js/coffees.js"></script>
+</body>
+</html>
